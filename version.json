@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/latest/download/debt_tracker_arm64.apk",
-  "notes": "Scheduled SMS at the due time, WhatsApp send confirmation, trend curve in Reports, smoother animations."
+  "notes": "Choose the language of client messages (SMS/WhatsApp) and add your name as a signature. Includes scheduled SMS, trend curve and smoother animations."
 }
