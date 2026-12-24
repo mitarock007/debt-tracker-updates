@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/latest/download/debt_tracker_arm64.apk",
-  "notes": "Initial release with background notifications, delete sync fix, home filters, due date badges, and update checker."
+  "notes": "New modern UI with animations, reliable automatic SMS, delete confirmation, and security and sync fixes."
 }
