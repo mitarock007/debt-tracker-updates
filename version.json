@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.1",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/latest/download/debt_tracker_arm64.apk",
-  "notes": "New modern UI with animations, reliable automatic SMS, delete confirmation, and security and sync fixes."
+  "notes": "Scheduled SMS at the due time, WhatsApp send confirmation, trend curve in Reports, smoother animations."
 }
