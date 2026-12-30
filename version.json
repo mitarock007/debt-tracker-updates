@@ -1,6 +1,12 @@
 {
-  "version": "1.3.0",
-  "notes": "- تعديل بيانات العميل وتعديل المعاملات\n- وصل السداد عبر واتساب\n- إصلاح رقم الهاتف في واتساب (0550...)\n- التحقق من التحديثات عند فتح البرنامج، وتحديثات خفيفة لاحقاً بدون APK\n\nتنبيه: التذكيرات ورسائل SMS المجدولة تذهب الآن إلى من سجلته بزر «أعطيت» مع موعد سداد. راجع المواعيد قبل تفعيلها.",
+  "version": "1.3.1",
+  "notes": "تغيير نص رسالة التذكير بالعربية: «نرجو تسديد مبلغ...»",
   "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
-  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk"
+  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk",
+  "code": {
+    "version": "1.3.1",
+    "native": 1,
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.1/debt_tracker_code.zip",
+    "sig": "6188a72e87e6f02495ab5bc248955f6afaa10f186ac9c247daff8a33361911b71de4a5ca7f3b1ff2f2f558470303ef452e338e5261d9d0e3e0d8908536bcb61d11b2c77025bff8ac0ecb28aa6f1b6ae7acf584280856af8773e2083692ea9b6058faaaaafd8128033aaa04e52d0030137a1a6bf019b4a9544e6c5b58b3d4ea343451d6b98b2db403f0310deb8f42a2f283ef4092c8e6379fd8dc72df1c89e5ed24870db33558d61e5163f5f889b84c0465d66a783cf58db80af1be43911758bd22350c60e672a00b787d86c215de1bc01a692f210310aa46874e332a7c8a235fb6a388f0a826453e9d689b56b353b84766ea4308044b6d7efa542e2ecfd53629e5307fd3fb824f782aad3de892baad63df9f08c81b83ad9627edf28922cfd0dbf1012e8a5f67ef615dcd78ce8e315a6a8f612f588be23e36c660ad55761f6122f082d5a85816e3b23341bbb13faafbc70cee9210a94c7160979df9e38445ac5dc2908a822f3ce5402bc908bfea6df2d6fad316dc8f58246b2a56c69698d86469"
+  }
 }
