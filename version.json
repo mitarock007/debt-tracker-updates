@@ -1,5 +1,6 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/latest/download/debt_tracker_arm64.apk",
-  "notes": "Choose the language of client messages (SMS/WhatsApp) and add your name as a signature. Includes scheduled SMS, trend curve and smoother animations."
+  "version": "1.3.0",
+  "notes": "- تعديل بيانات العميل وتعديل المعاملات\n- وصل السداد عبر واتساب\n- إصلاح رقم الهاتف في واتساب (0550...)\n- التحقق من التحديثات عند فتح البرنامج، وتحديثات خفيفة لاحقاً بدون APK\n\nتنبيه: التذكيرات ورسائل SMS المجدولة تذهب الآن إلى من سجلته بزر «أعطيت» مع موعد سداد. راجع المواعيد قبل تفعيلها.",
+  "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
+  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk"
 }
