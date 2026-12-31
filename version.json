@@ -1,12 +1,12 @@
 {
-  "version": "1.3.3",
-  "notes": "اختيار بلد رقم الهاتف لكل عميل، وبلد افتراضي للأرقام الجديدة في الإعدادات",
+  "version": "1.4.0",
+  "notes": "عملات متعددة برصيد منفصل لكل عملة (من الإعدادات)، وإصلاحات مهمة في الحفظ: المبالغ مثل 5,000، والضغط المزدوج، وحماية نسخة Google Drive",
   "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk",
   "code": {
-    "version": "1.3.3",
+    "version": "1.4.0",
     "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.3/debt_tracker_code.zip",
-    "sig": "5f7a224eef681f00b36fabe3f6d0df22580e2fcaf7c3651e2ff5617e2dfc08c03d66c14249654dbba8a922880e101a33c65cad72e6c98df68418822ac0dc5564dbd2018bfc74e13ef8968850ea3527e4d2ec964ba6bff9c24bfffdf2b6d00c1da8980a551e3eedd1e577b0b580a65fc1474fb3d79b43e027ce40d8b5ca821bd7bfac7f660b521abd12df7ed1b49f649f77b92b11c4b5f86617bbffbe0fd0226e2181c906c461aa5639e400a800549eeebb082fcb4a8c161dbdf38ce926181c3d6d97172b06b3a098fc151f2384e74a35cf5ac6a160bc1b7201db06fff5cf49c89af7810579a57d14a7cbbffedb485f7c458ee2610c1ce7b9bb7be209a90abc866030dd6c36211b9c3053605cbf3bf60063777c3098105af6216efd10e26432148e68aa9bc698f5c7e087ba9b860648043053e29a523053182fe7da0cecf8278309d80aadb68487e68d104f18ff906b5bad1cdd794fb5746057819b3ae9a9d38a1b372deb3f9b666cb8365bcf735f9fa2e494afb3949bb295e082049816be807d"
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.0/debt_tracker_code.zip",
+    "sig": "448256a8111614f0638d52a059c92800163d97652229f7d9fb235d17433aeb5dda2e67890c0bb143df2b3e1fb472d2d4ee3258b153ded17d0f57671a785e2a0c9f4c0cde63ac79646bcc78494b04b1ce7a317e277faa669a888974e80dc03f01b0af1bf27902ef808dd9b1164386f5123bb71543070ff98d39ded2c8582368598d004f7602a3b2d8ff7b653600340102b6c8fe4c09baa2c5c77e73407f814663f1af17b5c5e49ddbc7b2b79c60fd7e29cfadf09f6a6f9ce68ee90f05510fe4a2eb5b6fa3e9c686b72e3de2637aa19e8e5ef62b6f77e63008aaafb394a8c7271a4fdb723c1bf7dc08280d7886655bdc0129c738c720a8d9d54f4e18da5bf159b530d39aa911c4b1caf2c25ae51cb850265e7eb00d08818cc5712c9771874b8b0df00933ff554d637a7ff9176e77e5ee37b18bdb42f3634f71daf41d463399347728efba09ca5218ab180a53943061aff704ceeb13e61b8a0d83d1140f31f3fb78606fe85199a0db44ce30c8645cc42f0ef469d515eb7b4cb73582699419b96677"
   }
 }
