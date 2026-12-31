@@ -1,12 +1,6 @@
 {
-  "version": "1.4.1",
-  "notes": "العمل بهاتفين: جلب جديد الهاتف الآخر عند فتح التطبيق، ومزامنة الإعدادات (الاسم، العملات، البلد، الرسائل)، وفحص التحديثات عند الرجوع إلى التطبيق",
-  "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
-  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk",
-  "code": {
-    "version": "1.4.1",
-    "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.1/debt_tracker_code.zip",
-    "sig": "2b932ee873d9427fc32322ba54221a0deb88a102b3e526c88ddb002fdc8f4b8d5a785b5d73af74a3ca4940a7f22c53cdba91cc0f8fc39278e7c1133f230a60152494e16094ea93f248de21afa444dd1190394ca4da28655ae8df93b2d59ae44ff30ed05e7304a5e81e05efb0fbcc41647c0558e558b228449dde869770471dd6ee5d6f891e2de53f6999fddbf92c75e733e1ecaf293df76208eb96f4bd8f844d72a700b4d2507b7f81a201c9eea513eb14c238c1448fc6dc7e166d0e9ee5a8a3aa5f5e34844c0b6210b82abaed28f5a4a8aa63c42ed49b689fc71be03728ce2b787770b159fb6748834581f5d44d9468f4d80164ed37c04bad2cf390abafd36385b03bc315308d7536fa1af1ddba91e1cff113aa057c4845fbafead478321c9a3136dd91db4027dc5f7467a9456c3d28df8a29c35a3550047b16543246f67763881d223d3a491b362e47af0fdf9f2a37590d5b89fe31a1c1d6ac36cba0dfaf083f8cab159f074497a39d270fd8bfaaf87e4ef240a795c54ad4051b4d1fe796d9"
-  }
+  "version": "1.4.2",
+  "notes": "أيقونة جديدة، وسجل التغييرات يبيّن أي هاتف أضاف أو عدّل أو حذف، وإعدادات مرتبة، وزر الرجوع لا يُخرج من التطبيق",
+  "apk_fingerprint": "1de2dd9b9b5c4921a268b237bfa7f57ee39713338d1c51e657acd6af4db7f2c2",
+  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.2/debt_tracker_arm64.apk"
 }
