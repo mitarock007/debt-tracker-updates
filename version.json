@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
-  "notes": "عملات متعددة برصيد منفصل لكل عملة (من الإعدادات)، وإصلاحات مهمة في الحفظ: المبالغ مثل 5,000، والضغط المزدوج، وحماية نسخة Google Drive",
+  "version": "1.4.1",
+  "notes": "العمل بهاتفين: جلب جديد الهاتف الآخر عند فتح التطبيق، ومزامنة الإعدادات (الاسم، العملات، البلد، الرسائل)، وفحص التحديثات عند الرجوع إلى التطبيق",
   "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk",
   "code": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.0/debt_tracker_code.zip",
-    "sig": "448256a8111614f0638d52a059c92800163d97652229f7d9fb235d17433aeb5dda2e67890c0bb143df2b3e1fb472d2d4ee3258b153ded17d0f57671a785e2a0c9f4c0cde63ac79646bcc78494b04b1ce7a317e277faa669a888974e80dc03f01b0af1bf27902ef808dd9b1164386f5123bb71543070ff98d39ded2c8582368598d004f7602a3b2d8ff7b653600340102b6c8fe4c09baa2c5c77e73407f814663f1af17b5c5e49ddbc7b2b79c60fd7e29cfadf09f6a6f9ce68ee90f05510fe4a2eb5b6fa3e9c686b72e3de2637aa19e8e5ef62b6f77e63008aaafb394a8c7271a4fdb723c1bf7dc08280d7886655bdc0129c738c720a8d9d54f4e18da5bf159b530d39aa911c4b1caf2c25ae51cb850265e7eb00d08818cc5712c9771874b8b0df00933ff554d637a7ff9176e77e5ee37b18bdb42f3634f71daf41d463399347728efba09ca5218ab180a53943061aff704ceeb13e61b8a0d83d1140f31f3fb78606fe85199a0db44ce30c8645cc42f0ef469d515eb7b4cb73582699419b96677"
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.1/debt_tracker_code.zip",
+    "sig": "2b932ee873d9427fc32322ba54221a0deb88a102b3e526c88ddb002fdc8f4b8d5a785b5d73af74a3ca4940a7f22c53cdba91cc0f8fc39278e7c1133f230a60152494e16094ea93f248de21afa444dd1190394ca4da28655ae8df93b2d59ae44ff30ed05e7304a5e81e05efb0fbcc41647c0558e558b228449dde869770471dd6ee5d6f891e2de53f6999fddbf92c75e733e1ecaf293df76208eb96f4bd8f844d72a700b4d2507b7f81a201c9eea513eb14c238c1448fc6dc7e166d0e9ee5a8a3aa5f5e34844c0b6210b82abaed28f5a4a8aa63c42ed49b689fc71be03728ce2b787770b159fb6748834581f5d44d9468f4d80164ed37c04bad2cf390abafd36385b03bc315308d7536fa1af1ddba91e1cff113aa057c4845fbafead478321c9a3136dd91db4027dc5f7467a9456c3d28df8a29c35a3550047b16543246f67763881d223d3a491b362e47af0fdf9f2a37590d5b89fe31a1c1d6ac36cba0dfaf083f8cab159f074497a39d270fd8bfaaf87e4ef240a795c54ad4051b4d1fe796d9"
   }
 }
