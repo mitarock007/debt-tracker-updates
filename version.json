@@ -1,12 +1,12 @@
 {
-  "version": "1.4.3",
-  "notes": "- اسحب العميل أو العملية للتعديل أو الحذف\n- الأرقام بدون .0 في الآخر\n- إصلاح: التذكير من هاتف لم يعد يلغي تعديلاً من الهاتف الآخر (حدّث كل هواتفك)\n- حذف اللون الكحلي",
+  "version": "1.4.4",
+  "notes": "- اسحب العميل أو العملية في أي اتجاه: تعديل، أرشفة، حذف\n- إصلاح خطأ المزامنة 401 مع Google\n- رسائل مزامنة أوضح",
   "apk_fingerprint": "1de2dd9b9b5c4921a268b237bfa7f57ee39713338d1c51e657acd6af4db7f2c2",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.2/debt_tracker_arm64.apk",
   "code": {
-    "version": "1.4.3",
+    "version": "1.4.4",
     "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.3/debt_tracker_code.zip",
-    "sig": "9965c5723c20cde9c2b4afd1519b3d271776652f96b77253eac5dea4e91db4f39df2174a582957653baeec585d9fa78e547b46f8727ef5f7cc8aa6e3bc887dd1605ed944a780ae0961ff579a7f6aefa751ed72f72456587c8b38ec0ebedd07a11323997427a71cd416a2e49dd956481fff39fa0e26d27c7dfb9cc65be3f42e6bd31abace32b5392ed0ca7e1c631e93d1160c1835239ea7964381825a3f7ac7b3a3dddd0b4ddcf4d9a7a7c8e43514c3b3dec835cab3c816366aa2f26d62ae0c546eaa648b69fcae6c309d0db4597ac8cf8cecfcd2e0a8397f373a533bd3a354aeecfd7e2d0a4cb65723fdc1f7786c967d9d22c314ab2074b8ee74b67860852ce08bd1caaab816fc24d893fde14596965eda0eacd01eed1957d1f776072604f0e8be24162d31b6843c82ce13bc193836dbeb301baacbb46c5e9575523160e15266d59530b9da3a3eaf64f9c4ab163e1b62524450f5b073b7871e3406fc33f55bb26ff6225406064a6ae02199944a747819961274a28c0f08934ecf39047fe8cea7"
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.4/debt_tracker_code.zip",
+    "sig": "793d9298dcd1382e5a9d40788c64abb4a4afec8c3681d8b45dc8df14f25dc061281a5d7338997b5b52f277cce1e213cfd5c95028a57f5d8a21827f0824de93e4bc145201eaf532f3b79c38bd92dae879893222be48e50f4c64cc8bb450b7c7b7314acf0367fba2c58fdefec089b1c0e50f28c48e25533447ec2897913ad15baf280e2a09df7efc97e4dd36140a39bad0ba0f0b016da71cb4f3ab1e1fc8c5db9421a7808f09804d154339a4937bc5aba25b82598e518a7ab28751240ce3fd2bbdc6ba87af6b184a4cf2147cf1e7ce38b0a554267cd1f0c7d8bd872c81ee2d7e800d8f6a151ebe01328c5829b3f0f835ec000dd826e64588dc406c931800c32a2e577bbe4680ae21a6cc6206760988f8222128f8cd8cc5cadf284ea1fc6f72e073206eb80a0eae4681b9d2cb82a5472769102ede1696fc8d6f1a9f2f978a682a3e0a9e9cc67ac4df8d80502b37b5e23752eaeb2f06937b4ecd50943b9d13bb6e1c3c6755c165bfc9d361e4d5b1ceb46fff3c68f0cd260baeb2e796d9f0bdc08db5"
   }
 }
