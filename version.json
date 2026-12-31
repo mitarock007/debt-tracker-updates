@@ -1,12 +1,12 @@
 {
-  "version": "1.3.2",
-  "notes": "إصلاح أرقام واتساب و SMS المحفوظة بدون رمز الجزائر 213",
+  "version": "1.3.3",
+  "notes": "اختيار بلد رقم الهاتف لكل عميل، وبلد افتراضي للأرقام الجديدة في الإعدادات",
   "apk_fingerprint": "af74b676d8348e27b17f07839cca46b220c48519d9d63d468dfc57c4ec927107",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.0/debt_tracker_arm64.apk",
   "code": {
-    "version": "1.3.2",
+    "version": "1.3.3",
     "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.2/debt_tracker_code.zip",
-    "sig": "2c69f669bb379a2019dd31a9be2213da7172a8328e77e54557eca67e5694ab71ca580cc097db97bb5a55a6d88c9260569a3d9a14f5346e59882f64f7112cf4288b2ad804402d5af4c3da6e689b33490c89d8baa6d35cb430288a6538d4f7200a796caa0f79a090ec603cb37bfd92b980f13374dc108b4e31ccd672b54bd953e6d1070707532f13e3d496c712e1238b64bd7e0bdd369fc9702c7fa66659b3df43697478c4722df5c7259d8c28f7c04403a6e38af7311ab8ba00100b7f090aa201fe27fa3cdf8e4591092de54fb7e0b2430cf11ce6d2b0803577099f380eeaf5a5ac18c61fd8d06723f265e50c18dae9683cef263d669724300cc62c1b79be1e8fa7a4a6dd2a69ee32a353fa03ffca865cf3312ac718830a260e6420fe3b5b4ccf4a3abb1f15826b45b6b5c1db1caf8f3dc128a2713e7a3e5e6b18863baecf480b3274a899baeb02f4666954b34a85dbf34f4db7fe99890dc6b0537f00fe9a10fcb57d8ab2705abda3ef8643331ded80cfc99e6660ba742b6f7bcf9ff9f4d1f930"
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.3.3/debt_tracker_code.zip",
+    "sig": "5f7a224eef681f00b36fabe3f6d0df22580e2fcaf7c3651e2ff5617e2dfc08c03d66c14249654dbba8a922880e101a33c65cad72e6c98df68418822ac0dc5564dbd2018bfc74e13ef8968850ea3527e4d2ec964ba6bff9c24bfffdf2b6d00c1da8980a551e3eedd1e577b0b580a65fc1474fb3d79b43e027ce40d8b5ca821bd7bfac7f660b521abd12df7ed1b49f649f77b92b11c4b5f86617bbffbe0fd0226e2181c906c461aa5639e400a800549eeebb082fcb4a8c161dbdf38ce926181c3d6d97172b06b3a098fc151f2384e74a35cf5ac6a160bc1b7201db06fff5cf49c89af7810579a57d14a7cbbffedb485f7c458ee2610c1ce7b9bb7be209a90abc866030dd6c36211b9c3053605cbf3bf60063777c3098105af6216efd10e26432148e68aa9bc698f5c7e087ba9b860648043053e29a523053182fe7da0cecf8278309d80aadb68487e68d104f18ff906b5bad1cdd794fb5746057819b3ae9a9d38a1b372deb3f9b666cb8365bcf735f9fa2e494afb3949bb295e082049816be807d"
   }
 }
