@@ -1,12 +1,12 @@
 {
-  "version": "1.4.4",
-  "notes": "- اسحب العميل أو العملية في أي اتجاه: تعديل، أرشفة، حذف\n- إصلاح خطأ المزامنة 401 مع Google\n- رسائل مزامنة أوضح",
+  "version": "1.4.5",
+  "notes": "- اسحب القائمة إلى أقصى الأعلى أو الأسفل للمزامنة",
   "apk_fingerprint": "1de2dd9b9b5c4921a268b237bfa7f57ee39713338d1c51e657acd6af4db7f2c2",
   "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.2/debt_tracker_arm64.apk",
   "code": {
-    "version": "1.4.4",
+    "version": "1.4.5",
     "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.4/debt_tracker_code.zip",
-    "sig": "793d9298dcd1382e5a9d40788c64abb4a4afec8c3681d8b45dc8df14f25dc061281a5d7338997b5b52f277cce1e213cfd5c95028a57f5d8a21827f0824de93e4bc145201eaf532f3b79c38bd92dae879893222be48e50f4c64cc8bb450b7c7b7314acf0367fba2c58fdefec089b1c0e50f28c48e25533447ec2897913ad15baf280e2a09df7efc97e4dd36140a39bad0ba0f0b016da71cb4f3ab1e1fc8c5db9421a7808f09804d154339a4937bc5aba25b82598e518a7ab28751240ce3fd2bbdc6ba87af6b184a4cf2147cf1e7ce38b0a554267cd1f0c7d8bd872c81ee2d7e800d8f6a151ebe01328c5829b3f0f835ec000dd826e64588dc406c931800c32a2e577bbe4680ae21a6cc6206760988f8222128f8cd8cc5cadf284ea1fc6f72e073206eb80a0eae4681b9d2cb82a5472769102ede1696fc8d6f1a9f2f978a682a3e0a9e9cc67ac4df8d80502b37b5e23752eaeb2f06937b4ecd50943b9d13bb6e1c3c6755c165bfc9d361e4d5b1ceb46fff3c68f0cd260baeb2e796d9f0bdc08db5"
+    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.5/debt_tracker_code.zip",
+    "sig": "751d60c20dc36a0b16448cd98367c820ad9b1fdf05a8d89e83aa9a678aab6417b321e405f4825619b2738b596812052ad8f7115a13c8657d56da763ab033d53137f0928848d1a35869919f43ced6f39a46d187e8d224ffea69dd4bb7b7e28b208c2f55a6534aa701152294a50cce1912a457d02cf8369e4f55bd35930d4e616bab9fa9610ae65c9bfd98fbd51f170173459c3377fb3478f8ce97fb772cb662d16e058866fa1c4462074c8c1de90fc0df1d2f8d95c10653c94071921a9bb91538418a07c14e570011ebcc8352c9654268976aaa4fedc6f61c9e25b97a4d12289ba78a1c8ade4f232be55d3650e5cae42306a4aaa76d8041a34b128673bd82d3bab878326e37ad4c9b7328bf2a6dcc17a4257a0c7a1ddae3f25352321562c84520cbfd2df8de8205404a65137ea20a08c7eaeada89924e6804e22e7a34a98c18426141af603e1236b725281d53b26c5d6f61c3a41b5a2340c282b8207518dd62ce29d3cbd1e93ee6a84308b22e5f577cb73699cc32dcf105794905885a4c2ac0ee"
   }
 }
