@@ -1,12 +1,6 @@
 {
-  "version": "1.4.6",
-  "notes": "- تحت كل عميل: منذ كم يوم كان آخر تغيير\n- الاسم الطويل لا يغطي المبلغ\n- سحب جديد وسلس بأزرار دائرية",
-  "apk_fingerprint": "1de2dd9b9b5c4921a268b237bfa7f57ee39713338d1c51e657acd6af4db7f2c2",
-  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.2/debt_tracker_arm64.apk",
-  "code": {
-    "version": "1.4.6",
-    "native": 1,
-    "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.6/debt_tracker_code.zip",
-    "sig": "04b6c42613ab0f565ecd13b181b9bc68ef8bab844b28bcbc919cc8cb9076416941001157e1cf15a4c9874ec65365d688c76e30137a94e1b729fdde0e570aac2afbd1f87e9fb5648e37b6c2d72da47ab0b5e2c87acc1b0d00df4d3327919f83e455f4f826a074537569d7d8a819e53b848c783afef59a21bbc85b0648f4c9234d7db3e0f8db58436eb28d1cd15a4ffc84294a5696fb0b9b3555f05338558db98ed22d1d3517a25f695cdb8cd9a18a6b330cf0507c432f2cd1a42a56d2b2e001e0d6061014db2928d5bb4f1c12b6e48c7c08fe7fb2afd9aec0d39d0801140d37f8644c890ef3c7dd0713cf1baacf85646e67cbc41c18b9824a49cf144eefc45792f2eb30faa49b0efdd1953af99112cdd57926dae8a07fc22f1bafa985cce9dd2435e68913b91642904e65e711433dca86f7d6dff7e7fa0fedf2b1515ee86bc815e0820bd15d9dfb2b40108e059b035aec332effb9476103bce42bf3fc267b2932764e69bea97bca09ef0cc6ec1cc03ee35e476c2a750a0777407793a61249578d"
-  }
+  "version": "1.4.7",
+  "notes": "- فلتر «متأخرون» يُظهر المتأخرين فقط، و«الأحدث» حسب آخر عملية\n- البحث برقم الهاتف يعمل بأي شكل كُتب\n- التقارير: أيام صحيحة واختيار واضح لأخذت وأعطيت\n- التذكيرات تتبع ما تغيّر في هاتفك الآخر\n- إصلاح خطأ المزامنة مع Google (401)",
+  "apk_fingerprint": "95c5e8f6e34871f23d466067036679373e968de3025d31c1722cf8be6f04b168",
+  "url": "https://github.com/mitarock007/debt-tracker-updates/releases/download/v1.4.7/debt_tracker_arm64.apk"
 }
